@@ -1,0 +1,4 @@
+kind,category,amount,date,note
+income,Freelance,5000,2026-12-01,Sample project
+expense,Food,250.50,2026-12-02,Sample lunch
+expense,Transport,100,2026-12-03,Sample commute
